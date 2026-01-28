@@ -1,2 +1,2 @@
 # Secure-Adaptive-LoRa-Communication-with-Encrypted-Data-Transmission
-Designed a secure LoRa-based communication system implementing data encryption and adaptive frequency tuning to ensure reliable, low-power, and stable wireless data transmission for remote applications.
+Designed a secure LoRa-based communication system implementing lightweight data encryption and adaptive frequency tuning to ensure reliable, low-power, and stable wireless data transmission. The system dynamically optimized communication parameters to improve link performance and reduce interference, making it suitable for remote and mission-critical applications.
